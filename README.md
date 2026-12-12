@@ -1,6 +1,11 @@
 # Enterprise Windows 11 Migration
 
 ### Technical Project Management | Endpoint Modernization
+## Live Interactive Dashboard
+
+[Launch the Windows 11 Migration Dashboard](https://oliviakgarrett.github.io/enterprise-windows-11-migration/dashboard.html)
+
+Explore interactive deployment tracking, monthly progress reporting, project milestones, department-level metrics, and risk management using simulated project data.
 
 ## Executive Summary
 
